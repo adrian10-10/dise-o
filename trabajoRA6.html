@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Le Levain">
+    <meta name="author" content="Le Levain">
+    <title>Le Levain</title>
+   
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="miCarpeta/css/bootstrap.min.css">
+    
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    
+    <!--  CSS -->
+    <link rel="stylesheet" href="trabajoRA6.css">
+</head>
+<body>
+    <!-- ENCABEZADO -->
+    <header class="bg-black text-white py-4">
+        <div class="container d-flex align-items-center justify-content-between">
+            <img class="logo me-3" src="img/logo.png">
+
+             <!-- Titulo de la pagina -->
+            <div class="text-center">
+                <h1 class="h4 mb-1">LE LEVAIN</h1>
+                <h2 class="h4 mt-1">AU SECOURS DU VRAI PAIN</h2>
+            </div>
+
+            <!-- Iconos de idioma y boton de registro -->
+            <div class="d-flex align-items-center">
+                <img src="img/españa.png" class="rounded-circle me-2" width="25" height="25" alt="España">
+                <img src="img/uk.png" class="rounded-circle me-4" width="25" height="25" alt="UK">
+                <button class="btn btn-outline-light btn-sm">Registrarse</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- NAVEGACION -->
+    <nav class="navbar navbar-expand-lg sticky-top bg-light">
+        <div class="container">
+
+             <!-- Icono de menu cuando la pantalla es pequeña -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+             <!-- Menú de navegación -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Historia</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Productos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Ubicación</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#"><i class="fa-solid fa-cart-shopping"></i></a></li>
+
+                    <!-- Botón para abrir el modal -->
+                    <li class="nav-item">
+                        <button class="btn btn-primary btn-sm ms-2 mt-1" data-bs-toggle="modal" data-bs-target="#infoModal">
+                            Más Información
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    
+
+    <!-- CUERPO PRINCIPAL -->
+    <main class="container py-5">
+
+         <!-- Sección 1 -->
+        <section class="row align-items-center mb-5">
+            <div class="col-md-6">
+                <h3 class="fw-bold text-center">Le levain: Donde el buen pan revive</h3>
+                <p class="text-center">Hecho a mano, con ingredientes puros y la magia del tiempo, te ofrecemos el sabor auténtico del pan de siempre.</p>
+            </div>
+            <div class="col-md-6 text-center">
+                <img src="img/imagen1.png"class="img-fluid rounded">
+            </div>
+        </section>
+
+         <!-- Sección 2 -->
+        <section class="row align-items-center mb-5">
+            <div class="col-md-6 order-md-2">
+                <h3 class="fw-bold text-center" >Levain: Una experiencia completa de sabor</h3>
+                <p class="text-center">Disfruta de nuestra selección de panes rústicos, pasteles delicados, bollería dorada y postres que harán tus momentos más dulces.</p>
+            </div>
+            <div class="col-md-6 text-center">
+                <img src="img/imagen2.png" class="img-fluid rounded">
+            </div>
+        </section>
+
+         <!-- Video -->
+        <div class="text-center mb-5">
+            <video class="w-100 rounded" src="img/video.mp4" controls>
+                Tu navegador no soporta la etiqueta de video.
+            </video>
+        </div>
+
+         <!-- Sección 3 -->
+        <section class="row align-items-center">
+            <div class="col-md-6">
+                <h3 class="fw-bold text-center">En Le levain, nuestros maestros panaderos combinan talento y tradición</h3>
+                <p class="text-center">Para crear panes y pasteles excepcionales, asegurando que cada bocado sea una obra maestra de sabor y calidad.</p>
+            </div>
+            <div class="col-md-6 text-center">
+                <img src="img/imagen3.png" class="img-fluid rounded">
+            </div>
+        </section>
+    </main>
+
+   <!-- MAPA -->
+    <div class="text-white bg-success py-5">
+        <div class="container d-flex align-items-center">
+            
+            <!-- Imagen del mapa -->
+            <div class="col-md-6 text-center">
+                <img src="img/mapa.png" class="img-fluid rounded mb-3">
+            </div>
+            
+            <!-- Información -->
+            <div class="col-md-6 text-center">
+                <p>
+                    Contacta con nosotr@s,<br><br>
+                    <strong>Dónde estamos::</strong> <br>
+                    Calle San Juan de la Cruz, 6,<br>
+                    28026 - Pozuelo<br><br>
+                    <strong>Correo electrónico::</strong> <br>
+                    levianausecours@hotmail.com<br><br>
+                    <strong>Nuestro teléfono:</strong> <br>
+                    912 21 32 47
+                </p>
+            
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL DE BOOTSTRAP -->
+    <div class="modal fade" id="infoModal" tabindex="-1" aria-labelledby="infoModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="infoModalLabel">Bienvenido a Le Levain</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    En Le Levain, combinamos tradición y pasión para ofrecerte los mejores panes y pasteles. 
+                    Descubre nuestros productos artesanales y disfruta de una experiencia única en cada bocado.
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="bg-black text-white py-4">
+        <div class="container text-center">
+            <div class="mb-3">
+                <a href="#" aria-label="twiter" class="text-white me-3"><i class="fa-brands fa-twitter"></i></a>   <!-- m-e margen a la derecha -->
+                <a href="#" aria-label="facebook" class="text-white me-3"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#" aria-label="instagram" class="text-white"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <p class="mb-2">© 2024-2025. Todos los derechos reservados</p>
+            <p class="mb-0">Política de cookies | Política de privacidad | Aviso legal</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="miCarpeta/js/bootstrap.bundle.min.js"></script>
+    </body>
+</html>

@@ -1,0 +1,103 @@
+/* General */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+.logo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+
+/* Navegación */
+nav ul li {
+    margin-left: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+nav ul li a:hover {
+    transform: scale(1.1);
+}
+
+/* Main */
+main img {
+    width: 90%;
+}
+
+/* Video */
+video {
+    width: 100%;
+}
+
+/* Footer */
+footer div i {
+    font-size: 24px;
+    transition: transform 0.3s, color 0.3s;
+}
+
+footer div i:hover {
+    transform: scale(1.2);
+    color: #3498db;
+}
+
+/* Media Queries */
+/* Ajustes para pantallas pequeñas */
+@media (max-width: 768px) {
+    /* Centra los elementos del menú */
+    .navbar-nav {
+        text-align: center;
+    }
+
+    /* Tamaño del logo */
+    .logo {
+        width: 50px;
+        height: 50px;
+    }
+
+    /* Título pricipal */
+    .h4 {
+        font-size: 16px;
+    }
+
+     /* Boton de registrarse*/
+    .btn {
+        font-size: 12px;
+        padding: 6px 12px;
+    } 
+
+    /* Espacio de los elementos */
+    .container {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    /* Ajustar las imágenes */
+    main img {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    /* Tamaño de los titulos de las secciones */
+    .col-md-6 h3 {
+        font-size: 14px;
+    }
+
+    /* Tamaño de los parrafos de las secciones y de la informacion del mapa */
+    .col-md-6 p {
+        font-size: 14px;
+    }
+
+    /* Tamaño del pie de pagina */
+    footer{
+        font-size: 14px;
+    }
+
+}
+
